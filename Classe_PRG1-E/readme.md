@@ -263,27 +263,36 @@ cin >> gauche >> droite;
 
 ### Lundi
 - **Cours**
+  - [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxsjuj0ejqugn0n7jw3fac)
+  - Chap 7 => slide 28
 
 - **Labo**
   - Labo 05
 
 ### Mardi
 - **Cours**
+  - Chap 7 => terminé
 
 - **Labo**
+  - exercices chap 7
 
 ---
 > ## <a name="semaine_11"></a>SEMAINE 11 - 30.11.2026 - 06.12.2026 [⬆︎](readme.md#start)
 
 ### Lundi
 - **Cours**
+	- [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxsjuj0ejqugn0n7jw3fac)
+	- Chap 8 => slide ..
 
 - **Labo**
+	- Labo 06
 
 ### Mardi
 - **Cours**
+	- Chap 8 => slide ..
 
 - **Labo**
+	- Labo 06
 
 ---
 > ## <a name="semaine_12"></a>SEMAINE 12 - 07.12.2026 - 13.12.2026 [⬆︎](readme.md#start)

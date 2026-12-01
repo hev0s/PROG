@@ -225,6 +225,8 @@
 
 ### Lundi
 - **Cours**
+  - [Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxhb740ehkugn0z7961oaf)
+  - Chap 7 => slide 10
 
 ### Jeudi
 - **Labo**
@@ -232,22 +234,30 @@
 
 ### Vendredi
 - **Cours**
+  - Chap 7 => slide fin
+  - Chap 8 => slide 13
 
 - **Labo**
+  - exercices chap 7
 
 ---
 > ## <a name="semaine_11"></a>SEMAINE 11 - 30.11.2026 - 06.12.2026 [⬆︎](readme.md#start)
 
 ### Lundi
 - **Cours**
+  - [Revue Révision Chap 5](https://opendidac.heig-vd.in/users/evaluations/cmwoxhb740ehkugn0z7961oaf)
+  - Chap 8 => slide 31
 
 ### Jeudi
 - **Labo**
+  - Labo 06
 
 ### Vendredi
 - **Cours**
+  - Chap 8 => slide ..
 
 - **Labo**
+  - Labo 06
 
 ---
 > ## <a name="semaine_12"></a>SEMAINE 12 - 07.12.2026 - 13.12.2026 [⬆︎](readme.md#start)

@@ -15,4 +15,5 @@ add_executable(Demos_PRG1-D
     2026-10-30.cpp
     2026-11-10.cpp
     2026-11-17.cpp
+    2026-11-27.cpp
 )
