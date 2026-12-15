@@ -284,9 +284,12 @@
 
 ### Lundi
 - **Cours**
+	- Chap 9 => slide 9
+	- Exercice chap 8 et 9
 
 ### Jeudi
 - **Labo**
+	- Evaluation no 1 - Rattrapage	
 
 ### Vendredi
 - **Cours**
