@@ -318,11 +318,13 @@ cin >> gauche >> droite;
 
 ### Lundi
 - **Cours**
+	- chap 9 => slide 9
 
 - **Labo**
 
 ### Mardi
 - **Cours**
+	- chap 9 => slide 32
 
 - **Labo**
 
